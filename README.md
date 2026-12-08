@@ -2,7 +2,7 @@
 # 👋 Hey there, I'm Yawer nazir
 
 **
-💻  Computer science Engineering Student.**   
+💻  Computer Science & Engineering Graduate.**   
 
 ---
 
